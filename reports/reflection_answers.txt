@@ -1,0 +1,11 @@
+Transformational AI: Analyzing Ecommerce Large Datasets for Machine Learning
+Completed by: Devin Thomas
+—————————————-
+
+Question 1: Rating: float, Title: str, Text: str, Images: list[dict[str, str]], ASIN: str, parent_asin: str, user_id: str, timestamp: int, helpful_vote: int, verified_purchase: bool
+Question 2: It showed what I expected: 5 rows of output from the top.
+Question 3: We changed the settings of pandas to show more data per row, and used a parameter when calling head() to ensure we got 10 rows instead of 5 like before.
+Question 4: The first dataset contains more data about the user e.g. their user id and the exact string of text that they put in the review, while the second dataset has more information about the product such as its description and details.
+Question 5: .info()
+Question 6: Most of the top rated products are cheap
+Question 7: There are more 4.5 than any other value
